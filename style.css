@@ -1,0 +1,8 @@
+body { background: #a69cb7; margin: 0; font-family: sans-serif; }
+.analytics-view { padding: 10px; display: flex; }
+.block-user-0 { color: #70f9da; font-size: 21px; margin-bottom: 5px; }
+.block-helper-1 { color: #9f469; font-size: 20px; margin-bottom: 5px; }
+.block-auth-2 { color: #bf2f3c; font-size: 15px; margin-bottom: 5px; }
+.block-shipping-3 { color: #2d2325; font-size: 15px; margin-bottom: 5px; }
+.block-notify-4 { color: #5dbf4f; font-size: 12px; margin-bottom: 5px; }
+.block-validator-5 { color: #319ee2; font-size: 12px; margin-bottom: 5px; }
