@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenctringify",
+        "uuid": 17418148,
+        "checksum": "811od9"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
